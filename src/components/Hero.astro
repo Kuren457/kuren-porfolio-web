@@ -31,7 +31,8 @@ const r = rutas(idioma);
 
     <!-- Disponibilidad y comisiones (Ko-fi) -->
     <div class="flex flex-wrap justify-center items-center gap-3 mt-5 relative z-20">
-        <p class="disponible">{t.hero.disponible}</p>
+        <!-- Cada parte sin partir: si no cabe en una línea, corta en el «·» -->
+        <p class="disponible"><span class="disponible__texto">{t.hero.disponible.split(' · ').map((parte, i) => <>{i > 0 && ' · '}<span class="disponible__parte">{parte}</span></>)}</span></p>
         <a href={t.sitio.kofi} target="_blank" rel="noopener noreferrer" class="comisiones">{t.hero.comisiones}</a>
     </div>
 

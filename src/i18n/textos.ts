@@ -26,7 +26,7 @@ const es = {
     hero: {
         subtitulo: 'Digital Artist & Game Developer',
         presentacion: 'Hago arte para videojuegos, en pixel art y en 3D, y he trabajado en BloodRunner, OuroJam, Hells Gamble y Neorb.',
-        disponible: 'Disponible ya · en remoto o en Madrid',
+        disponible: 'Media jornada o prácticas · Remoto, Madrid o Segovia',
         comisiones: 'Comisiones abiertas ↗',
         conoceme: 'Conóceme',
         proyectos: 'Mi Portfolio',
@@ -173,7 +173,7 @@ const en: typeof es = {
     hero: {
         subtitulo: 'Digital Artist & Game Developer',
         presentacion: 'I make art for video games, in pixel art and 3D, and I have worked on BloodRunner, OuroJam, Hells Gamble and Neorb.',
-        disponible: 'Available now · remote or in Madrid',
+        disponible: 'Part-time or internship · Remote, Madrid or Segovia',
         comisiones: 'Commissions open ↗',
         conoceme: 'About me',
         proyectos: 'My portfolio',
