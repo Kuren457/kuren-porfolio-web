@@ -30,6 +30,8 @@ const alternativas = (['es', 'en'] as const).map((otro) => ({ idioma: otro, url:
 		<link rel="icon" type="image/png" href="/png-banners/avatar.png" />
 		<title>{titulo}</title>
 		<meta name="description" content={descripcion} />
+		<meta name="keywords" content={t.sitio.palabrasClave} />
+		<meta name="author" content="Miguel Ángel Vera Ximénez" />
 		<link rel="canonical" href={url} />
 		<link rel="sitemap" href="/sitemap-index.xml" />
 		{alternativas.map((a) => <link rel="alternate" hreflang={a.idioma} href={a.url} />)}
